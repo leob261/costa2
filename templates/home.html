@@ -1,0 +1,38 @@
+<!--template/home.html-->
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UFT-8">
+    <meta name="viewport" content ="width=device-width,initial scale-scale=1.0">
+    <link rel="stylesheet" href ="{{url_for('static',filename=style.css) }}">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="{{url_for ('home')}}">home</a></li>
+            <li><a href="{{url_for ('about')}}">about</a></li>
+            <li><a href="{{url_for ('contact')}}">contact</a></li>
+        </ul>
+    </nav>
+    <div>
+    <p>Home
+    <br>
+    <p>second pargraph
+    <p>
+    <br>
+    <P>third paragraph
+    </div>
+     <img src="static/costacoffee.jpg" alt="logo"
+     height ="1840">
+     <h1>Login</h1>
+    <form method="post" action="{{ url_for('login') }}">
+    <label for="username">Username:</label>
+    <input type="text" id="username" name="username" required>
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" required>
+    <button type="submit">Login</button>
+    </form>
+
+</body>
+</html>
